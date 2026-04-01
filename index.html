@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cricket Maharaja</title>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '902747615165622');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=902747615165622&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #0b2a2a, #061616);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ✨ Background Shine */
+body::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(120deg, transparent, rgba(0,255,150,0.15), transparent);
+  animation: shine 6s linear infinite;
+}
+
+@keyframes shine {
+  0% { transform: translate(-50%, -50%) rotate(0deg); }
+  100% { transform: translate(50%, 50%) rotate(360deg); }
+}
+
+/* 📦 Outer margin wrapper */
+.wrapper {
+  padding: 20px;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* 💎 Glass Card */
+.container {
+  padding: 30px 20px;
+  border-radius: 25px;
+  text-align: center;
+  color: #fff;
+
+  /* Glass Effect */
+  background: rgba(20, 50, 50, 0.6);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  /* Glow Border */
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 0 30px rgba(0,255,150,0.15);
+
+  position: relative;
+  z-index: 2;
+
+  /* Slide Animation */
+  transform: translateY(80px);
+  opacity: 0;
+  animation: slideUp 1s ease forwards;
+}
+
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.tag {
+  background: rgba(0,255,150,0.15);
+  padding: 8px 15px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.profile {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: url('https://via.placeholder.com/100') center/cover;
+  margin: auto;
+  margin-bottom: 15px;
+  border: 2px solid rgba(255,255,255,0.2);
+}
+
+h1 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.desc {
+  font-size: 14px;
+  color: #d0d0d0;
+  margin-bottom: 20px;
+}
+
+.countdown {
+  margin: 20px 0;
+  font-size: 16px;
+}
+
+.countdown span {
+  color: #00ff9c;
+  font-weight: bold;
+}
+
+/* 🚀 Button */
+.btn {
+  background: linear-gradient(90deg, #00c26e, #00ff9c);
+  padding: 15px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  display: block;
+  margin: 15px 0;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0,255,150,0.3);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+.footer {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 15px;
+}
+
+.line {
+  margin: 15px 0;
+  border-top: 1px dashed rgba(255,255,255,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+  <div class="container">
+
+    <div class="tag">🏏 Cricket Updates & Insights</div>
+
+    <div class="profile" style="background: url('logo.png') center/cover;"></div>
+
+    <h1>SHIVAAY THAKUR</h1>
+
+    <div class="desc">
+      Honest analysis • Match insights • Community driven
+    </div>
+
+    <div class="countdown">
+      FREE JOINING ENDS IN <span id="timer">60</span>s
+    </div>
+
+    <a href="#" class="btn" id="joinBtn">Subscribe Free 🚀</a>
+
+    <div class="footer">
+      Stay informed with transparent cricket analysis
+    </div>
+
+    <div class="line"></div>
+
+    <div class="footer">
+      Disclaimer: This channel shares cricket updates, analysis, and general information for fans. It does not promote betting or gambling. No outcomes are guaranteed. Please verify independently and act responsibly.
+    </div>
+
+  </div>
+</div>
+
+<script>
+let time = 60;
+let timer = document.getElementById("timer");
+
+let countdown = setInterval(() => {
+  time--;
+  timer.innerText = time;
+
+  if (time <= 0) {
+    clearInterval(countdown);
+    window.location.href = "https://t.me/+No_1Ykr2ZVQzMzg1";
+  }
+}, 1000);
+
+document.getElementById("joinBtn").addEventListener("click", function(){
+  window.location.href = "https://t.me/+lQlsl4_nv7c0MjM1";
+});
+</script>
+
+</body>
+</html>
